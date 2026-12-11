@@ -132,7 +132,12 @@ namespace Ryx.Core.Editor.Validation
             SerializedProperty property,
             RequiredReferenceViolationKind kind)
         {
-            var detail = property.objectReferenceInstanceIDValue != 0 ? "has a missing reference." : "is null.";
+#if UNITY_6000_4_OR_NEWER
+            var hasMissingReference = property.objectReferenceEntityIdValue != EntityId.None;
+#else
+            var hasMissingReference = property.objectReferenceInstanceIDValue != 0;
+#endif
+            var detail = hasMissingReference ? "has a missing reference." : "is null.";
             AddViolation(violations, targetType, assetPath, objectPath, fieldPath, elementIndex, kind,
                 $"is required but {detail}");
         }
