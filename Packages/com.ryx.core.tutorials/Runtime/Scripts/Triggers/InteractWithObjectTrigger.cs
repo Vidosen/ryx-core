@@ -43,7 +43,11 @@ public class InteractWithObjectTrigger : TutorialTrigger
                 {
                     if (hitObject.CompareTag(tag))
                     {
+#if UNITY_6000_3_OR_NEWER
+                        string objectId = hitObject.GetEntityId().ToString();
+#else
                         string objectId = hitObject.GetInstanceID().ToString();
+#endif
                         interactedObjectIds.Add(objectId);
 
                         if (!requireAllObjects || interactedObjectIds.Count >= targetTags.Count)
