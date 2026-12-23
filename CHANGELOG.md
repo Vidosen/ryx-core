@@ -4,6 +4,13 @@ Packages are versioned and tagged independently (`<package-id>/<version>`); the 
 tags stopped at `v0.3.0` on 2026-06-01 and are not continued. Releases are therefore dated, with
 each package's own version stated inline.
 
+## Unreleased
+
+### Added
+
+- `com.ryx.core.tutorialmask` 0.1.0 — tutorial focus mask with a hole over one UGUI target, tap
+  blocking, a pointing finger and a popup gate. Depends only on `com.unity.ugui`.
+
 ## 2026-07-26
 
 Released: `com.ryx.core.app` 0.1.0, `com.ryx.core.save` 0.1.0, `com.ryx.core.fps` 0.2.0

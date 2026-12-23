@@ -10,6 +10,7 @@ Reusable Unity 6 packages shared by Ryx projects.
 - `com.ryx.core.hands`: tag-based hand, grab, and tool-grab runtime.
 - `com.ryx.core.interaction`: interaction state and optional UGUI presentation.
 - `com.ryx.core.save`: versioned save documents, migrations, pluggable stores.
+- `com.ryx.core.tutorialmask`: UGUI focus mask that dims the screen around one tutorial target.
 - `com.ryx.core.tutorials`: FTUE chapters, steps, triggers, with Localization support.
 - `com.ryx.core.ui`: reusable UGUI controls, context-gated views, and effects.
 

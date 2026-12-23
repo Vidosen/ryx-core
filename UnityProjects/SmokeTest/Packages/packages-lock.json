@@ -70,6 +70,14 @@
         "com.unity.ugui": "2.0.0"
       }
     },
+    "com.ryx.core.tutorialmask": {
+      "version": "file:com.ryx.core.tutorialmask",
+      "depth": 0,
+      "source": "embedded",
+      "dependencies": {
+        "com.unity.ugui": "2.0.0"
+      }
+    },
     "com.ryx.core.ui": {
       "version": "file:com.ryx.core.ui",
       "depth": 0,
