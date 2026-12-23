@@ -1,0 +1,13 @@
+{
+  "name": "com.ryx.core.tutorialmask",
+  "displayName": "Ryx Core Tutorial Mask",
+  "version": "0.1.0",
+  "unity": "6000.0",
+  "description": "UGUI tutorial focus mask: dims the screen around one element, blocks other taps and points a finger at it.",
+  "author": {
+    "name": "Ryx Games"
+  },
+  "dependencies": {
+    "com.unity.ugui": "2.0.0"
+  }
+}
